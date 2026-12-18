@@ -1,0 +1,20 @@
+====================================
+       CYBERSHIELD SECURITY REPORT
+====================================
+Total Logs Processed: 11
+
+SECURITY INCIDENTS
+
+Alert ID: 1
+IP Address: 192.168.1.20
+Username: user2
+Threat Score: 40
+Failed Attempts: 4
+Status: RESOLVED
+
+Alert ID: 2
+IP Address: 192.168.1.50
+Username: user5
+Threat Score: 30
+Failed Attempts: 3
+Status: ACTIVE
